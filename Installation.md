@@ -12,7 +12,7 @@ The installation of SyncData2 needs only a few steps:
 
 SyncData3 will now install, all needed information are gathered from the Content Management System.
 
-You will receive an email from SyncData3 which contains a **key**. Please save this key, you will need it to authorize commands your are sending to SyncData3!
+You will receive an email from SyncData3 which contains a **key**. Please save this key, you will need it to authorize commands your are sending to SyncData3! The key will also be quoted on the installation result page.
 
 ## .htaccess ##
 
